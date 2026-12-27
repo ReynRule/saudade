@@ -6,7 +6,7 @@
  "players": {
   "Rith": {
    "guild": "SD",
-   "lastScore": 14520,
+   "lastScore": 14535,
    "hours": {
     "2026-12-26T23": {
      "count": 160,
@@ -69,8 +69,8 @@
      "gain": 870
     },
     "2026-12-27T14": {
-     "count": 162,
-     "gain": 810
+     "count": 165,
+     "gain": 825
     }
    },
    "jumps": {
@@ -226,7 +226,7 @@
   },
   "Docpo": {
    "guild": "SD2",
-   "lastScore": 12935,
+   "lastScore": 12950,
    "hours": {
     "2026-12-26T23": {
      "count": 136,
@@ -289,8 +289,8 @@
      "gain": 815
     },
     "2026-12-27T14": {
-     "count": 121,
-     "gain": 605
+     "count": 124,
+     "gain": 620
     }
    },
    "jumps": {
@@ -575,7 +575,7 @@
   },
   "Linxx_Hybrid": {
    "guild": "SD",
-   "lastScore": 16962,
+   "lastScore": 16980,
    "hours": {
     "2026-12-26T23": {
      "count": 160,
@@ -638,8 +638,8 @@
      "gain": 1044
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 1026
+     "count": 166,
+     "gain": 1044
     }
    },
    "jumps": {
@@ -942,7 +942,7 @@
   },
   "SD_G O J O": {
    "guild": "SD4",
-   "lastScore": 3478,
+   "lastScore": 3482,
    "hours": {
     "2026-12-26T23": {
      "count": 108,
@@ -1005,8 +1005,8 @@
      "gain": 222
     },
     "2026-12-27T14": {
-     "count": 103,
-     "gain": 206
+     "count": 105,
+     "gain": 210
     }
    },
    "jumps": {
@@ -1268,7 +1268,7 @@
   },
   "gab1_mrs": {
    "guild": "SD4",
-   "lastScore": 5052,
+   "lastScore": 5060,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -1331,8 +1331,8 @@
      "gain": 464
     },
     "2026-12-27T14": {
-     "count": 108,
-     "gain": 432
+     "count": 110,
+     "gain": 440
     }
    },
    "jumps": {
@@ -1431,7 +1431,7 @@
   },
   "SD_GIT": {
    "guild": "SD2",
-   "lastScore": 13050,
+   "lastScore": 13065,
    "hours": {
     "2026-12-26T23": {
      "count": 149,
@@ -1494,8 +1494,8 @@
      "gain": 825
     },
     "2026-12-27T14": {
-     "count": 152,
-     "gain": 760
+     "count": 155,
+     "gain": 775
     }
    },
    "jumps": {
@@ -1763,7 +1763,7 @@
   },
   "MattyP3o5": {
    "guild": "SD2",
-   "lastScore": 10315,
+   "lastScore": 10345,
    "hours": {
     "2026-12-26T23": {
      "count": 159,
@@ -1826,16 +1826,22 @@
      "gain": 0
     },
     "2026-12-27T14": {
-     "count": 0,
-     "gain": 0
+     "count": 1,
+     "gain": 30
     }
    },
    "jumps": {
-    "total": 0,
+    "total": 1,
     "j10": 0,
     "j20": 0,
-    "j30": 0,
-    "hours": {}
+    "j30": 1,
+    "hours": {
+     "2026-12-27T14": {
+      "j10": 0,
+      "j20": 0,
+      "j30": 1
+     }
+    }
    },
    "past": [
     {
@@ -1920,7 +1926,7 @@
   },
   "RhanRhan": {
    "guild": "SD2",
-   "lastScore": 10952,
+   "lastScore": 10964,
    "hours": {
     "2026-12-26T23": {
      "count": 159,
@@ -1983,8 +1989,8 @@
      "gain": 696
     },
     "2026-12-27T14": {
-     "count": 161,
-     "gain": 644
+     "count": 164,
+     "gain": 656
     }
    },
    "jumps": {
@@ -2222,7 +2228,7 @@
   },
   "justBubi": {
    "guild": "SD4",
-   "lastScore": 8810,
+   "lastScore": 8820,
    "hours": {
     "2026-12-26T23": {
      "count": 103,
@@ -2285,8 +2291,8 @@
      "gain": 550
     },
     "2026-12-27T14": {
-     "count": 102,
-     "gain": 510
+     "count": 104,
+     "gain": 520
     }
    },
    "jumps": {
@@ -2373,7 +2379,7 @@
   },
   "Zaem_": {
    "guild": "SD",
-   "lastScore": 13280,
+   "lastScore": 13295,
    "hours": {
     "2026-12-26T23": {
      "count": 152,
@@ -2436,8 +2442,8 @@
      "gain": 830
     },
     "2026-12-27T14": {
-     "count": 154,
-     "gain": 770
+     "count": 157,
+     "gain": 785
     }
    },
    "jumps": {
@@ -2530,7 +2536,7 @@
   },
   "DC_Sherlock": {
    "guild": "SD2",
-   "lastScore": 12825,
+   "lastScore": 12840,
    "hours": {
     "2026-12-26T23": {
      "count": 146,
@@ -2593,8 +2599,8 @@
      "gain": 900
     },
     "2026-12-27T14": {
-     "count": 104,
-     "gain": 595
+     "count": 107,
+     "gain": 610
     }
    },
    "jumps": {
@@ -2712,7 +2718,7 @@
   },
   "SD_Chillax": {
    "guild": "SD",
-   "lastScore": 18828,
+   "lastScore": 18846,
    "hours": {
     "2026-12-26T23": {
      "count": 158,
@@ -2775,8 +2781,8 @@
      "gain": 1050
     },
     "2026-12-27T14": {
-     "count": 164,
-     "gain": 984
+     "count": 167,
+     "gain": 1002
     }
    },
    "jumps": {
@@ -2914,7 +2920,7 @@
   },
   "SD_Fatal": {
    "guild": "SD",
-   "lastScore": 15663,
+   "lastScore": 15679,
    "hours": {
     "2026-12-26T23": {
      "count": 160,
@@ -2977,8 +2983,8 @@
      "gain": 983
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 908
+     "count": 166,
+     "gain": 924
     }
    },
    "jumps": {
@@ -3065,7 +3071,7 @@
   },
   "MiniHerb": {
    "guild": "SD3",
-   "lastScore": 7020,
+   "lastScore": 7028,
    "hours": {
     "2026-12-26T23": {
      "count": 89,
@@ -3128,8 +3134,8 @@
      "gain": 448
     },
     "2026-12-27T14": {
-     "count": 105,
-     "gain": 420
+     "count": 107,
+     "gain": 428
     }
    },
    "jumps": {
@@ -3216,7 +3222,7 @@
   },
   "HolyHerb": {
    "guild": "SD",
-   "lastScore": 17202,
+   "lastScore": 17220,
    "hours": {
     "2026-12-26T23": {
      "count": 159,
@@ -3279,8 +3285,8 @@
      "gain": 1062
     },
     "2026-12-27T14": {
-     "count": 164,
-     "gain": 984
+     "count": 167,
+     "gain": 1002
     }
    },
    "jumps": {
@@ -3393,7 +3399,7 @@
   },
   "Dr Sugar": {
    "guild": "SD2",
-   "lastScore": 13810,
+   "lastScore": 13825,
    "hours": {
     "2026-12-26T23": {
      "count": 160,
@@ -3456,8 +3462,8 @@
      "gain": 870
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 815
+     "count": 166,
+     "gain": 830
     }
    },
    "jumps": {
@@ -3550,7 +3556,7 @@
   },
   "HolyRGC": {
    "guild": "SD4",
-   "lastScore": 2112,
+   "lastScore": 2120,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -3613,8 +3619,8 @@
      "gain": 444
     },
     "2026-12-27T14": {
-     "count": 104,
-     "gain": 416
+     "count": 106,
+     "gain": 424
     }
    },
    "jumps": {
@@ -3997,7 +4003,7 @@
   },
   "kh51": {
    "guild": "SD3",
-   "lastScore": 6682,
+   "lastScore": 6690,
    "hours": {
     "2026-12-26T23": {
      "count": 101,
@@ -4060,8 +4066,8 @@
      "gain": 222
     },
     "2026-12-27T14": {
-     "count": 96,
-     "gain": 462
+     "count": 98,
+     "gain": 470
     }
    },
    "jumps": {
@@ -4188,7 +4194,7 @@
   },
   "SD_Lotuszz": {
    "guild": "SD3",
-   "lastScore": 7444,
+   "lastScore": 7452,
    "hours": {
     "2026-12-26T23": {
      "count": 107,
@@ -4251,8 +4257,8 @@
      "gain": 464
     },
     "2026-12-27T14": {
-     "count": 108,
-     "gain": 432
+     "count": 110,
+     "gain": 440
     }
    },
    "jumps": {
@@ -4478,7 +4484,7 @@
   },
   "SD_Tenalp": {
    "guild": "SD",
-   "lastScore": 12402,
+   "lastScore": 12420,
    "hours": {
     "2026-12-26T23": {
      "count": 161,
@@ -4541,8 +4547,8 @@
      "gain": 1068
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 978
+     "count": 166,
+     "gain": 996
     }
    },
    "jumps": {
@@ -4629,7 +4635,7 @@
   },
   "Aspiraring": {
    "guild": "SD3",
-   "lastScore": 3566,
+   "lastScore": 3570,
    "hours": {
     "2026-12-26T23": {
      "count": 103,
@@ -4692,8 +4698,8 @@
      "gain": 226
     },
     "2026-12-27T14": {
-     "count": 104,
-     "gain": 208
+     "count": 106,
+     "gain": 212
     }
    },
    "jumps": {
@@ -4774,7 +4780,7 @@
   },
   "_H4d3s": {
    "guild": "SD2",
-   "lastScore": 13730,
+   "lastScore": 13745,
    "hours": {
     "2026-12-26T23": {
      "count": 100,
@@ -4837,8 +4843,8 @@
      "gain": 865
     },
     "2026-12-27T14": {
-     "count": 162,
-     "gain": 810
+     "count": 165,
+     "gain": 825
     }
    },
    "jumps": {
@@ -4924,7 +4930,7 @@
   },
   "DeadLegion66": {
    "guild": "SD4",
-   "lastScore": 7648,
+   "lastScore": 7656,
    "hours": {
     "2026-12-26T23": {
      "count": 109,
@@ -4987,8 +4993,8 @@
      "gain": 484
     },
     "2026-12-27T14": {
-     "count": 111,
-     "gain": 444
+     "count": 113,
+     "gain": 452
     }
    },
    "jumps": {
@@ -5063,7 +5069,7 @@
   },
   "stoic_": {
    "guild": "SD3",
-   "lastScore": 5196,
+   "lastScore": 5202,
    "hours": {
     "2026-12-26T23": {
      "count": 102,
@@ -5126,8 +5132,8 @@
      "gain": 192
     },
     "2026-12-27T14": {
-     "count": 104,
-     "gain": 312
+     "count": 106,
+     "gain": 318
     }
    },
    "jumps": {
@@ -5202,7 +5208,7 @@
   },
   "Painlessly": {
    "guild": "SD3",
-   "lastScore": 9505,
+   "lastScore": 9515,
    "hours": {
     "2026-12-26T23": {
      "count": 110,
@@ -5265,8 +5271,8 @@
      "gain": 635
     },
     "2026-12-27T14": {
-     "count": 112,
-     "gain": 560
+     "count": 114,
+     "gain": 570
     }
    },
    "jumps": {
@@ -5387,7 +5393,7 @@
   },
   "sausage_racky": {
    "guild": "SD3",
-   "lastScore": 9525,
+   "lastScore": 9535,
    "hours": {
     "2026-12-26T23": {
      "count": 110,
@@ -5450,8 +5456,8 @@
      "gain": 600
     },
     "2026-12-27T14": {
-     "count": 111,
-     "gain": 555
+     "count": 113,
+     "gain": 565
     }
    },
    "jumps": {
@@ -5526,7 +5532,7 @@
   },
   "-ProV-": {
    "guild": "SD3",
-   "lastScore": 9165,
+   "lastScore": 9170,
    "hours": {
     "2026-12-26T23": {
      "count": 116,
@@ -5589,8 +5595,8 @@
      "gain": 560
     },
     "2026-12-27T14": {
-     "count": 117,
-     "gain": 585
+     "count": 118,
+     "gain": 590
     }
    },
    "jumps": {
@@ -6040,7 +6046,7 @@
   },
   "BabbyYoda2018": {
    "guild": "SD4",
-   "lastScore": 5211,
+   "lastScore": 5217,
    "hours": {
     "2026-12-26T23": {
      "count": 101,
@@ -6103,8 +6109,8 @@
      "gain": 330
     },
     "2026-12-27T14": {
-     "count": 102,
-     "gain": 306
+     "count": 104,
+     "gain": 312
     }
    },
    "jumps": {
@@ -6167,7 +6173,7 @@
   },
   "Zukie": {
    "guild": "SD5",
-   "lastScore": 1176,
+   "lastScore": 1180,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -6230,8 +6236,8 @@
      "gain": 166
     },
     "2026-12-27T14": {
-     "count": 73,
-     "gain": 146
+     "count": 75,
+     "gain": 150
     }
    },
    "jumps": {
@@ -6288,7 +6294,7 @@
   },
   "Copper76": {
    "guild": "SD3",
-   "lastScore": 7148,
+   "lastScore": 7156,
    "hours": {
     "2026-12-26T23": {
      "count": 93,
@@ -6351,8 +6357,8 @@
      "gain": 448
     },
     "2026-12-27T14": {
-     "count": 105,
-     "gain": 420
+     "count": 107,
+     "gain": 428
     }
    },
    "jumps": {
@@ -6409,7 +6415,7 @@
   },
   "SD_Jorv": {
    "guild": "SD",
-   "lastScore": 14570,
+   "lastScore": 14585,
    "hours": {
     "2026-12-26T23": {
      "count": 147,
@@ -6472,8 +6478,8 @@
      "gain": 870
     },
     "2026-12-27T14": {
-     "count": 161,
-     "gain": 805
+     "count": 164,
+     "gain": 820
     }
    },
    "jumps": {
@@ -6571,7 +6577,7 @@
   },
   "SD_Dadagamer11": {
    "guild": "SD2",
-   "lastScore": 11020,
+   "lastScore": 11032,
    "hours": {
     "2026-12-26T23": {
      "count": 160,
@@ -6634,8 +6640,8 @@
      "gain": 696
     },
     "2026-12-27T14": {
-     "count": 160,
-     "gain": 640
+     "count": 163,
+     "gain": 652
     }
    },
    "jumps": {
@@ -6692,7 +6698,7 @@
   },
   "Zaryuutensi": {
    "guild": "SD",
-   "lastScore": 17214,
+   "lastScore": 17256,
    "hours": {
     "2026-12-26T23": {
      "count": 157,
@@ -6755,15 +6761,15 @@
      "gain": 1152
     },
     "2026-12-27T14": {
-     "count": 164,
-     "gain": 1056
+     "count": 167,
+     "gain": 1098
     }
    },
    "jumps": {
-    "total": 60,
+    "total": 61,
     "j10": 0,
     "j20": 0,
-    "j30": 60,
+    "j30": 61,
     "hours": {
      "2026-12-26T23": {
       "j10": 0,
@@ -6833,7 +6839,7 @@
      "2026-12-27T14": {
       "j10": 0,
       "j20": 0,
-      "j30": 3
+      "j30": 4
      }
     }
    },
@@ -6878,7 +6884,7 @@
   },
   "czi": {
    "guild": "SD2",
-   "lastScore": 16873,
+   "lastScore": 16894,
    "hours": {
     "2026-12-26T23": {
      "count": 22,
@@ -6941,8 +6947,8 @@
      "gain": 1151
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 1087
+     "count": 166,
+     "gain": 1108
     }
    },
    "jumps": {
@@ -6993,7 +6999,7 @@
   },
   "Aurora": {
    "guild": "SD",
-   "lastScore": 16416,
+   "lastScore": 16434,
    "hours": {
     "2026-12-26T23": {
      "count": 157,
@@ -7056,8 +7062,8 @@
      "gain": 1050
     },
     "2026-12-27T14": {
-     "count": 160,
-     "gain": 960
+     "count": 163,
+     "gain": 978
     }
    },
    "jumps": {
@@ -7441,7 +7447,7 @@
   },
   "Auto": {
    "guild": "SD",
-   "lastScore": 16890,
+   "lastScore": 16908,
    "hours": {
     "2026-12-26T23": {
      "count": 163,
@@ -7504,8 +7510,8 @@
      "gain": 1068
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 978
+     "count": 166,
+     "gain": 996
     }
    },
    "jumps": {
@@ -7659,7 +7665,7 @@
   },
   "SD_Lx": {
    "guild": "SD3",
-   "lastScore": 10268,
+   "lastScore": 10276,
    "hours": {
     "2026-12-26T23": {
      "count": 148,
@@ -7722,8 +7728,8 @@
      "gain": 644
     },
     "2026-12-27T14": {
-     "count": 150,
-     "gain": 600
+     "count": 152,
+     "gain": 608
     }
    },
    "jumps": {
@@ -7877,7 +7883,7 @@
   },
   "_AuK_": {
    "guild": "SD2",
-   "lastScore": 13810,
+   "lastScore": 13825,
    "hours": {
     "2026-12-26T23": {
      "count": 150,
@@ -7940,8 +7946,8 @@
      "gain": 875
     },
     "2026-12-27T14": {
-     "count": 162,
-     "gain": 810
+     "count": 165,
+     "gain": 825
     }
    },
    "jumps": {
@@ -8012,7 +8018,7 @@
   },
   "MrBoterkoek": {
    "guild": "SD",
-   "lastScore": 16950,
+   "lastScore": 16968,
    "hours": {
     "2026-12-26T23": {
      "count": 163,
@@ -8075,8 +8081,8 @@
      "gain": 1056
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 978
+     "count": 166,
+     "gain": 996
     }
    },
    "jumps": {
@@ -8126,7 +8132,7 @@
   },
   "FakeToggle": {
    "guild": "SD3",
-   "lastScore": 3976,
+   "lastScore": 3982,
    "hours": {
     "2026-12-26T23": {
      "count": 43,
@@ -8189,8 +8195,8 @@
      "gain": 264
     },
     "2026-12-27T14": {
-     "count": 79,
-     "gain": 237
+     "count": 81,
+     "gain": 243
     }
    },
    "jumps": {
@@ -8332,7 +8338,7 @@
   },
   "xRedragon666": {
    "guild": "SD2",
-   "lastScore": 13010,
+   "lastScore": 13020,
    "hours": {
     "2026-12-26T23": {
      "count": 148,
@@ -8395,8 +8401,8 @@
      "gain": 815
     },
     "2026-12-27T14": {
-     "count": 153,
-     "gain": 765
+     "count": 155,
+     "gain": 775
     }
    },
    "jumps": {
@@ -8441,7 +8447,7 @@
   },
   "Dim": {
    "guild": "SD",
-   "lastScore": 16428,
+   "lastScore": 16446,
    "hours": {
     "2026-12-26T23": {
      "count": 158,
@@ -8504,8 +8510,8 @@
      "gain": 1026
     },
     "2026-12-27T14": {
-     "count": 159,
-     "gain": 954
+     "count": 162,
+     "gain": 972
     }
    },
    "jumps": {
@@ -8544,7 +8550,7 @@
   },
   "Grizzly76": {
    "guild": "SD4",
-   "lastScore": 3531,
+   "lastScore": 3534,
    "hours": {
     "2026-12-26T23": {
      "count": 58,
@@ -8607,8 +8613,8 @@
      "gain": 225
     },
     "2026-12-27T14": {
-     "count": 71,
-     "gain": 213
+     "count": 72,
+     "gain": 216
     }
    },
    "jumps": {
@@ -8647,7 +8653,7 @@
   },
   "meballsitch": {
    "guild": "SD3",
-   "lastScore": 6948,
+   "lastScore": 6956,
    "hours": {
     "2026-12-26T23": {
      "count": 101,
@@ -8710,8 +8716,8 @@
      "gain": 436
     },
     "2026-12-27T14": {
-     "count": 101,
-     "gain": 404
+     "count": 103,
+     "gain": 412
     }
    },
    "jumps": {
@@ -8750,7 +8756,7 @@
   },
   "Step1k": {
    "guild": "SD2",
-   "lastScore": 11885,
+   "lastScore": 11900,
    "hours": {
     "2026-12-26T23": {
      "count": 161,
@@ -8813,8 +8819,8 @@
      "gain": 875
     },
     "2026-12-27T14": {
-     "count": 162,
-     "gain": 810
+     "count": 165,
+     "gain": 825
     }
    },
    "jumps": {
@@ -8859,7 +8865,7 @@
   },
   "Wano_Capital": {
    "guild": "SD4",
-   "lastScore": 7580,
+   "lastScore": 7588,
    "hours": {
     "2026-12-26T23": {
      "count": 109,
@@ -8922,8 +8928,8 @@
      "gain": 472
     },
     "2026-12-27T14": {
-     "count": 112,
-     "gain": 448
+     "count": 114,
+     "gain": 456
     }
    },
    "jumps": {
@@ -8962,7 +8968,7 @@
   },
   "Mini_Linxx": {
    "guild": "SD4",
-   "lastScore": 7044,
+   "lastScore": 7052,
    "hours": {
     "2026-12-26T23": {
      "count": 101,
@@ -9025,8 +9031,8 @@
      "gain": 444
     },
     "2026-12-27T14": {
-     "count": 104,
-     "gain": 416
+     "count": 106,
+     "gain": 424
     }
    },
    "jumps": {
@@ -9065,7 +9071,7 @@
   },
   "50xPhilippp": {
    "guild": "SD4",
-   "lastScore": 2159,
+   "lastScore": 2162,
    "hours": {
     "2026-12-26T23": {
      "count": 79,
@@ -9128,8 +9134,8 @@
      "gain": 58
     },
     "2026-12-27T14": {
-     "count": 75,
-     "gain": 199
+     "count": 76,
+     "gain": 202
     }
    },
    "jumps": {
@@ -9168,7 +9174,7 @@
   },
   "SD_Rhaegar": {
    "guild": "SD4",
-   "lastScore": 7110,
+   "lastScore": 7118,
    "hours": {
     "2026-12-26T23": {
      "count": 102,
@@ -9231,8 +9237,8 @@
      "gain": 444
     },
     "2026-12-27T14": {
-     "count": 100,
-     "gain": 400
+     "count": 102,
+     "gain": 408
     }
    },
    "jumps": {
@@ -9297,7 +9303,7 @@
   },
   "SD_no name": {
    "guild": "SD2",
-   "lastScore": 14176,
+   "lastScore": 14194,
    "hours": {
     "2026-12-26T23": {
      "count": 161,
@@ -9360,8 +9366,8 @@
      "gain": 1020
     },
     "2026-12-27T14": {
-     "count": 155,
-     "gain": 930
+     "count": 158,
+     "gain": 948
     }
    },
    "jumps": {
@@ -9400,7 +9406,7 @@
   },
   "Soullll1": {
    "guild": "SD5",
-   "lastScore": 1606,
+   "lastScore": 1608,
    "hours": {
     "2026-12-26T23": {
      "count": 103,
@@ -9463,8 +9469,8 @@
      "gain": 81
     },
     "2026-12-27T14": {
-     "count": 67,
-     "gain": 67
+     "count": 69,
+     "gain": 69
     }
    },
    "jumps": {
@@ -9503,7 +9509,7 @@
   },
   "HerbHoly": {
    "guild": "SD",
-   "lastScore": 20691,
+   "lastScore": 20716,
    "hours": {
     "2026-12-26T23": {
      "count": 158,
@@ -9566,8 +9572,8 @@
      "gain": 1165
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 1081
+     "count": 167,
+     "gain": 1106
     }
    },
    "jumps": {
@@ -9672,7 +9678,7 @@
   },
   "LakuJK": {
    "guild": "SD2",
-   "lastScore": 14346,
+   "lastScore": 14364,
    "hours": {
     "2026-12-26T23": {
      "count": 143,
@@ -9735,8 +9741,8 @@
      "gain": 462
     },
     "2026-12-27T14": {
-     "count": 7,
-     "gain": 66
+     "count": 10,
+     "gain": 84
     }
    },
    "jumps": {
@@ -9953,7 +9959,7 @@
   },
   "Lost_Marine": {
    "guild": "SD3",
-   "lastScore": 2883,
+   "lastScore": 2886,
    "hours": {
     "2026-12-26T23": {
      "count": 48,
@@ -10016,8 +10022,8 @@
      "gain": 227
     },
     "2026-12-27T14": {
-     "count": 67,
-     "gain": 252
+     "count": 68,
+     "gain": 255
     }
    },
    "jumps": {
@@ -10076,7 +10082,7 @@
   },
   "SeaSalt16": {
    "guild": "SD4",
-   "lastScore": 1725,
+   "lastScore": 1727,
    "hours": {
     "2026-12-26T23": {
      "count": 100,
@@ -10139,8 +10145,8 @@
      "gain": 111
     },
     "2026-12-27T14": {
-     "count": 102,
-     "gain": 102
+     "count": 104,
+     "gain": 104
     }
    },
    "jumps": {
@@ -10270,7 +10276,7 @@
   },
   "JiaaGC": {
    "guild": "SD5",
-   "lastScore": 3276,
+   "lastScore": 3280,
    "hours": {
     "2026-12-26T23": {
      "count": 95,
@@ -10333,8 +10339,8 @@
      "gain": 206
     },
     "2026-12-27T14": {
-     "count": 95,
-     "gain": 190
+     "count": 97,
+     "gain": 194
     }
    },
    "jumps": {
@@ -10367,7 +10373,7 @@
   },
   "_Natee_": {
    "guild": "SD",
-   "lastScore": 13800,
+   "lastScore": 13815,
    "hours": {
     "2026-12-26T23": {
      "count": 149,
@@ -10430,8 +10436,8 @@
      "gain": 870
     },
     "2026-12-27T14": {
-     "count": 161,
-     "gain": 805
+     "count": 164,
+     "gain": 820
     }
    },
    "jumps": {
@@ -10464,7 +10470,7 @@
   },
   "Aruzu": {
    "guild": "SD2",
-   "lastScore": 10996,
+   "lastScore": 11008,
    "hours": {
     "2026-12-26T23": {
      "count": 145,
@@ -10527,8 +10533,8 @@
      "gain": 692
     },
     "2026-12-27T14": {
-     "count": 161,
-     "gain": 644
+     "count": 164,
+     "gain": 656
     }
    },
    "jumps": {
@@ -10561,7 +10567,7 @@
   },
   "Kuroxeno": {
    "guild": "SD3",
-   "lastScore": 1539,
+   "lastScore": 1543,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -10624,8 +10630,8 @@
      "gain": 0
     },
     "2026-12-27T14": {
-     "count": 20,
-     "gain": 82
+     "count": 21,
+     "gain": 86
     }
    },
    "jumps": {
@@ -10652,7 +10658,7 @@
   },
   "tunalix": {
    "guild": "SD5",
-   "lastScore": 1820,
+   "lastScore": 1822,
    "hours": {
     "2026-12-26T23": {
      "count": 105,
@@ -10715,8 +10721,8 @@
      "gain": 114
     },
     "2026-12-27T14": {
-     "count": 108,
-     "gain": 108
+     "count": 110,
+     "gain": 110
     }
    },
    "jumps": {
@@ -10845,7 +10851,7 @@
   },
   "BIS": {
    "guild": "SD",
-   "lastScore": 18468,
+   "lastScore": 18480,
    "hours": {
     "2026-12-26T23": {
      "count": 155,
@@ -10908,8 +10914,8 @@
      "gain": 1044
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 978
+     "count": 165,
+     "gain": 990
     }
    },
    "jumps": {
@@ -10982,7 +10988,7 @@
   },
   "SD_Basterix": {
    "guild": "SD2",
-   "lastScore": 13875,
+   "lastScore": 13890,
    "hours": {
     "2026-12-26T23": {
      "count": 160,
@@ -11045,8 +11051,8 @@
      "gain": 870
     },
     "2026-12-27T14": {
-     "count": 162,
-     "gain": 810
+     "count": 165,
+     "gain": 825
     }
    },
    "jumps": {
@@ -11073,7 +11079,7 @@
   },
   "BIG4LEN": {
    "guild": "SD2",
-   "lastScore": 10782,
+   "lastScore": 10800,
    "hours": {
     "2026-12-26T23": {
      "count": 151,
@@ -11136,8 +11142,8 @@
      "gain": 0
     },
     "2026-12-27T14": {
-     "count": 141,
-     "gain": 870
+     "count": 144,
+     "gain": 888
     }
    },
    "jumps": {
@@ -11374,7 +11380,7 @@
   },
   "airiset": {
    "guild": "SD4",
-   "lastScore": 5512,
+   "lastScore": 5516,
    "hours": {
     "2026-12-26T23": {
      "count": 80,
@@ -11437,8 +11443,8 @@
      "gain": 356
     },
     "2026-12-27T14": {
-     "count": 83,
-     "gain": 332
+     "count": 84,
+     "gain": 336
     }
    },
    "jumps": {
@@ -11459,7 +11465,7 @@
   },
   "SD_Try2": {
    "guild": "SD",
-   "lastScore": 9545,
+   "lastScore": 9562,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -11522,8 +11528,8 @@
      "gain": 962
     },
     "2026-12-27T14": {
-     "count": 157,
-     "gain": 862
+     "count": 160,
+     "gain": 879
     }
    },
    "jumps": {
@@ -11560,7 +11566,7 @@
   },
   "altant": {
    "guild": "SD5",
-   "lastScore": 7632,
+   "lastScore": 7640,
    "hours": {
     "2026-12-26T23": {
      "count": 110,
@@ -11623,8 +11629,8 @@
      "gain": 484
     },
     "2026-12-27T14": {
-     "count": 112,
-     "gain": 448
+     "count": 114,
+     "gain": 456
     }
    },
    "jumps": {
@@ -11645,7 +11651,7 @@
   },
   "sayonara pan": {
    "guild": "SD5",
-   "lastScore": 9820,
+   "lastScore": 9830,
    "hours": {
     "2026-12-26T23": {
      "count": 147,
@@ -11708,8 +11714,8 @@
      "gain": 655
     },
     "2026-12-27T14": {
-     "count": 122,
-     "gain": 610
+     "count": 124,
+     "gain": 620
     }
    },
    "jumps": {
@@ -11730,7 +11736,7 @@
   },
   "smiley102": {
    "guild": "SD5",
-   "lastScore": 2320,
+   "lastScore": 2322,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -11793,8 +11799,8 @@
      "gain": 188
     },
     "2026-12-27T14": {
-     "count": 97,
-     "gain": 194
+     "count": 98,
+     "gain": 196
     }
    },
    "jumps": {
@@ -11831,7 +11837,7 @@
   },
   "RAMDAN Prime": {
    "guild": "SD2",
-   "lastScore": 11150,
+   "lastScore": 11160,
    "hours": {
     "2026-12-26T23": {
      "count": 110,
@@ -11894,8 +11900,8 @@
      "gain": 655
     },
     "2026-12-27T14": {
-     "count": 90,
-     "gain": 565
+     "count": 92,
+     "gain": 575
     }
    },
    "jumps": {
@@ -11970,7 +11976,7 @@
   },
   "Dima T8rz8k": {
    "guild": "SD3",
-   "lastScore": 10632,
+   "lastScore": 10644,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -12033,8 +12039,8 @@
      "gain": 720
     },
     "2026-12-27T14": {
-     "count": 111,
-     "gain": 666
+     "count": 113,
+     "gain": 678
     }
    },
    "jumps": {
@@ -12048,7 +12054,7 @@
   },
   "rotiset": {
    "guild": "SD",
-   "lastScore": 14904,
+   "lastScore": 14922,
    "hours": {
     "2026-12-26T23": {
      "count": 56,
@@ -12111,8 +12117,8 @@
      "gain": 984
     },
     "2026-12-27T14": {
-     "count": 152,
-     "gain": 912
+     "count": 155,
+     "gain": 930
     }
    },
    "jumps": {
@@ -12142,7 +12148,7 @@
   },
   "Kellychatty": {
    "guild": "SD3",
-   "lastScore": 10008,
+   "lastScore": 10016,
    "hours": {
     "2026-12-26T23": {
      "count": 14,
@@ -12205,8 +12211,8 @@
      "gain": 648
     },
     "2026-12-27T14": {
-     "count": 150,
-     "gain": 600
+     "count": 152,
+     "gain": 608
     }
    },
    "jumps": {
@@ -12251,7 +12257,7 @@
   },
   "SD_Zoe": {
    "guild": "SD3",
-   "lastScore": 3282,
+   "lastScore": 3286,
    "hours": {
     "2026-12-26T23": {
      "count": 0,
@@ -12314,8 +12320,8 @@
      "gain": 222
     },
     "2026-12-27T14": {
-     "count": 103,
-     "gain": 206
+     "count": 105,
+     "gain": 210
     }
    },
    "jumps": {
@@ -12409,7 +12415,7 @@
   },
   "player65898799": {
    "guild": "SD4",
-   "lastScore": 5132,
+   "lastScore": 5144,
    "hours": {
     "2026-12-27T00": {
      "count": 94,
@@ -12468,8 +12474,8 @@
      "gain": 512
     },
     "2026-12-27T14": {
-     "count": 119,
-     "gain": 476
+     "count": 122,
+     "gain": 488
     }
    },
    "jumps": {
@@ -12499,7 +12505,7 @@
   },
   "SD_yungicecube": {
    "guild": "SD",
-   "lastScore": 12385,
+   "lastScore": 12400,
    "hours": {
     "2026-12-27T00": {
      "count": 53,
@@ -12558,8 +12564,8 @@
      "gain": 875
     },
     "2026-12-27T14": {
-     "count": 163,
-     "gain": 815
+     "count": 166,
+     "gain": 830
     }
    },
    "jumps": {
@@ -12572,5 +12578,5 @@
    "past": []
   }
  },
- "updated": 1798354249819
+ "updated": 1798354311820
 }
